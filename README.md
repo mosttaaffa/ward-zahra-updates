@@ -1,2 +1,4 @@
-# ward-zahra-updates
-Ward &amp; Zahra ERP — installer updates only (no source code)
+# Ward & Zahra ERP — التحديثات
+المستودع ده فيه ملفات التثبيت والتحديث التلقائي بس (من غير أي كود ولا بيانات).
+- لتثبيت البرنامج أول مرة: نزّل ملف `WardZahra-Setup-*.exe` وشغّله.
+- بعد كده البرنامج بيتحدث لوحده من هنا.
