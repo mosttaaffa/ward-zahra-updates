@@ -1,8 +1,8 @@
-version: 0.8.1
+version: 0.8.2
 files:
-  - url: WardZahra-Setup-0.8.1.exe
-    sha512: 3aWKW3BF8oURwgOVpKa04PeTMIScmYD+hmOeZ4ionKF7U5dWML3G54+9UkflmdF7SSiPyQmACFkpaTyeVLhWiA==
-    size: 84669934
-path: WardZahra-Setup-0.8.1.exe
-sha512: 3aWKW3BF8oURwgOVpKa04PeTMIScmYD+hmOeZ4ionKF7U5dWML3G54+9UkflmdF7SSiPyQmACFkpaTyeVLhWiA==
-releaseDate: '2026-12-01T23:26:27.798Z'
+  - url: WardZahra-Setup-0.8.2.exe
+    sha512: GnR09EIpPgUfJ5TzkGU9bUWZzwZJjO3oGXkQWWjtu0Xz8A2xLgr8uO3rQjj6OKuMQBbKk1DWvbKEl5Hanhm22Q==
+    size: 84702038
+path: WardZahra-Setup-0.8.2.exe
+sha512: GnR09EIpPgUfJ5TzkGU9bUWZzwZJjO3oGXkQWWjtu0Xz8A2xLgr8uO3rQjj6OKuMQBbKk1DWvbKEl5Hanhm22Q==
+releaseDate: '2026-12-02T09:11:41.592Z'
